@@ -1,58 +1,15 @@
-# Георгий Кулаков
+# Georgy Kulakov
 
-Делаю веб-интерфейсы на TypeScript, Android-приложения на Kotlin и небольшие игры. В эту страницу тоже спрятал одну — для неё понадобятся два щелчка и немного внимания.
+I build interfaces for the web and Android. Two of my web projects explore the same subject from different angles. **Locus** presents interiors through photography and typography, while my **3D room viewer** lets you move the camera yourself.
 
-![Ночная радиорубка в горах. В окне горит лампа, за лесом мигает огонь на мачте.](assets/night-shift.png)
+### Locus
 
-## Ночная смена
+<a href="https://locus-seven.vercel.app/"><img src="https://raw.githubusercontent.com/gakulakov/Locus/514bb15b394465594438a2dc43520b6446cf9599/src/Assets/images/Left.png" width="31%" alt="Living room from Locus"></a> <a href="https://locus-seven.vercel.app/"><img src="https://raw.githubusercontent.com/gakulakov/Locus/514bb15b394465594438a2dc43520b6446cf9599/src/Assets/images/Center.png" width="31%" alt="Workspace from Locus"></a> <a href="https://locus-seven.vercel.app/"><img src="https://raw.githubusercontent.com/gakulakov/Locus/514bb15b394465594438a2dc43520b6446cf9599/src/Assets/images/Rigth.png" width="31%" alt="Library from Locus"></a>
 
-В эфире потерялся горный маяк. На полях журнала остались четыре частоты, на которых его слышали подряд. С каждым переходом шаг рос на 0,1 МГц.
+An interior design studio site built with React and TypeScript. [Visit Locus](https://locus-seven.vercel.app/) · [Source](https://github.com/gakulakov/Locus)
 
-**101,3 → 101,5 → 101,8 → 102,2 → ?**
+### More to explore
 
-Поверни ручку приёмника — открой одну из частот.
-
-<details>
-<summary>102,6 МГц</summary>
-
-Сквозь треск слышен прогноз погоды. Ты повторил последний шаг в 0,4 МГц. Для следующего перехода прибавь к шагу ещё одну десятую.
-
-</details>
-
-<details>
-<summary>102,7 МГц</summary>
-
-**Есть сигнал!** Лампа вспыхивает четыре раза. В журнале пометка дежурного: «Для проверки связи отправь импульсы в обратном порядке».
-
-Маяк передал **короткий · длинный · короткий · короткий**. Как ответишь?
-
-<details>
-<summary>Короткий · длинный · короткий · короткий</summary>
-
-Из динамика доносится собственное эхо. Попробуй прочитать принятую строку справа налево.
-
-</details>
-
-<details>
-<summary>Короткий · короткий · длинный · короткий</summary>
-
-**«Рубка, это маяк. Слышу отлично. До утра!»** На склоне дважды мигает огонь. Можно заваривать чай.
-
-</details>
-
-</details>
-
-<details>
-<summary>102,8 МГц</summary>
-
-На этой частоте только шелест дождя. До неё от последней записи 0,6 МГц. Проверь, сколько десятых нужно добавить после шагов 0,2, 0,3 и 0,4.
-
-</details>
-
-## Ещё три проекта
-
-| Проект | Что внутри |
-| --- | --- |
-| [Locus](https://github.com/gakulakov/Locus) | Веб-интерфейс на TypeScript. [Открыть демо](https://locus-seven.vercel.app/) |
-| [BurgerApp](https://github.com/gakulakov/BurgerApp) | Android-приложение на Kotlin с экранами, свёрстанными в XML. |
-| [Flappy Bird](https://github.com/gakulakov/flappy-bird-rnge) | Мобильная версия аркады на React Native. |
+- **3D room viewer** — Switch between architectural models and orbit each room in Three.js. [Open viewer](https://threejs-model-changer.vercel.app/) · [Source](https://github.com/gakulakov/threejs-model-changer)
+- **Memory Game** — Flip two cards at a time and find the eight matching pairs of tech logos. [Play a round](https://memory-game-gakulakov.vercel.app/) · [Source](https://github.com/gakulakov/memory-game)
+- **BurgerApp** — A native Android project with Kotlin and XML layouts. [Explore the code](https://github.com/gakulakov/BurgerApp)
