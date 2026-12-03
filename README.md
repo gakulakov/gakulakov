@@ -1,15 +1,5 @@
-## Frontend Developer
+## Hi, I’m Georgy
 
-I build tools for people who work with data and graphics. At T1, I designed and shipped a **React and Electron desktop app** that lets engineers query a document database and see how its cluster is performing. The first working version shipped in a month.
+I’m a frontend developer at T1. I’ve been working in software since 2019, and I spend most of my time writing TypeScript and React for web and mobile interfaces.
 
-**Interactive maps** · For T1’s employee app, I built a floor plan editor in Pixi.js and a mobile booking interface in React Native and Skia. Office admins could draw the layouts, and colleagues could pick a desk directly on the map.
-
-**Graphics tools** · At LS Graphics, I built the perspective controls that let designers fit flat artwork onto a surface in Figma. [See the Mockup plugin](https://www.ls.graphics/figma-mockup-plugin)
-
-![A flat illustration beside the same artwork mapped onto four perspective handles](assets/perspective.png)
-
-### Try a project
-
-- **3D room viewer** · Switch interiors and orbit the scene in Three.js. [Open viewer](https://threejs-model-changer.vercel.app/) · [Code](https://github.com/gakulakov/threejs-model-changer)
-- **Locus** · An interior design studio site built with React and TypeScript. [Visit site](https://locus-seven.vercel.app/) · [Code](https://github.com/gakulakov/Locus)
-- **Memory Game** · Turn over cards and find eight matching pairs. [Play](https://memory-game-gakulakov.vercel.app/) · [Code](https://github.com/gakulakov/memory-game)
+I’m interested in how the architecture of an application shapes the way it feels to use. I enjoy working through those decisions in code and talking them through with other developers. Mentoring is part of my work, and hands-on engineering is where I feel most at home.
