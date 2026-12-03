@@ -1,21 +1,15 @@
-# Georgy Kulakov
+## Frontend Developer
 
-I’m a frontend and full-stack engineer at T1. I’ve been building software professionally since 2019, mainly with React and TypeScript.
+I build tools for people who work with data and graphics. At T1, I designed and shipped a **React and Electron desktop app** that lets engineers query a document database and see how its cluster is performing. The first working version shipped in a month.
 
-At T1, I designed and built an Electron desktop app for querying a document database and monitoring its clusters. I shipped the first working version in a month, then moved metrics collection into a separate Go service so the database no longer had to store its own monitoring data.
+**Interactive maps** · For T1’s employee app, I built a floor plan editor in Pixi.js and a mobile booking interface in React Native and Skia. Office admins could draw the layouts, and colleagues could pick a desk directly on the map.
 
-Before T1, I worked on the Mockup plugin for Figma at LS Graphics. I built the image-warping tools that let designers fit flat artwork onto a surface in perspective. I’ve also led frontend teams and mentored developers. Today my focus is hands-on engineering.
+**Graphics tools** · At LS Graphics, I built the perspective controls that let designers fit flat artwork onto a surface in Figma. [See the Mockup plugin](https://www.ls.graphics/figma-mockup-plugin)
 
-## Side projects
+![A flat illustration beside the same artwork mapped onto four perspective handles](assets/perspective.png)
 
-### Locus
+### Try a project
 
-<a href="https://locus-seven.vercel.app/"><img src="https://raw.githubusercontent.com/gakulakov/Locus/514bb15b394465594438a2dc43520b6446cf9599/src/Assets/images/Left.png" width="31%" alt="Living room from Locus"></a> <a href="https://locus-seven.vercel.app/"><img src="https://raw.githubusercontent.com/gakulakov/Locus/514bb15b394465594438a2dc43520b6446cf9599/src/Assets/images/Center.png" width="31%" alt="Workspace from Locus"></a> <a href="https://locus-seven.vercel.app/"><img src="https://raw.githubusercontent.com/gakulakov/Locus/514bb15b394465594438a2dc43520b6446cf9599/src/Assets/images/Rigth.png" width="31%" alt="Library from Locus"></a>
-
-An interior design studio site built with React and TypeScript. [Visit Locus](https://locus-seven.vercel.app/) · [Source](https://github.com/gakulakov/Locus)
-
-### More to explore
-
-- **3D room viewer** — Switch between architectural models and orbit each room in Three.js. [Open viewer](https://threejs-model-changer.vercel.app/) · [Source](https://github.com/gakulakov/threejs-model-changer)
-- **Memory Game** — Flip two cards at a time and find the eight matching pairs of tech logos. [Play a round](https://memory-game-gakulakov.vercel.app/) · [Source](https://github.com/gakulakov/memory-game)
-- **BurgerApp** — A native Android project with Kotlin and XML layouts. [Explore the code](https://github.com/gakulakov/BurgerApp)
+- **3D room viewer** · Switch interiors and orbit the scene in Three.js. [Open viewer](https://threejs-model-changer.vercel.app/) · [Code](https://github.com/gakulakov/threejs-model-changer)
+- **Locus** · An interior design studio site built with React and TypeScript. [Visit site](https://locus-seven.vercel.app/) · [Code](https://github.com/gakulakov/Locus)
+- **Memory Game** · Turn over cards and find eight matching pairs. [Play](https://memory-game-gakulakov.vercel.app/) · [Code](https://github.com/gakulakov/memory-game)
