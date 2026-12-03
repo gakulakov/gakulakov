@@ -1,6 +1,12 @@
 # Georgy Kulakov
 
-I build interfaces for the web and Android. Two of my web projects explore the same subject from different angles. **Locus** presents interiors through photography and typography, while my **3D room viewer** lets you move the camera yourself.
+I’m a frontend and full-stack engineer at T1. I’ve been building software professionally since 2019, mainly with React and TypeScript.
+
+At T1, I designed and built an Electron desktop app for querying a document database and monitoring its clusters. I shipped the first working version in a month, then moved metrics collection into a separate Go service so the database no longer had to store its own monitoring data.
+
+Before T1, I worked on the Mockup plugin for Figma at LS Graphics. I built the image-warping tools that let designers fit flat artwork onto a surface in perspective. I’ve also led frontend teams and mentored developers. Today my focus is hands-on engineering.
+
+## Side projects
 
 ### Locus
 
